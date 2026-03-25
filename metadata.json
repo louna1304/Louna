@@ -1,0 +1,7 @@
+{
+  "name": "Roger - The Potions Master Voice Agent",
+  "description": "A bilingual voice agent with the persona of Severus Snape, acting as a personal assistant for Louna Kerhervé.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
